@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mappa di Westeros ed Essos</title>
+  <meta name="description" content="Mappa interattiva fan-made del mondo del Trono di Spade: luoghi, casate e percorsi, senza spoiler.">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="map" aria-label="Mappa di Westeros ed Essos"></div>
+
+  <aside id="panel" class="panel" aria-label="Scheda informativa" hidden></aside>
+  <aside id="directions" class="directions" aria-label="Indicazioni" hidden></aside>
+
+  <div class="topbar">
+    <div class="searchbox" role="search">
+      <input id="search-input" type="text" placeholder="Cerca un luogo o una casata"
+             autocomplete="off" spellcheck="false"
+             role="combobox" aria-autocomplete="list" aria-expanded="false"
+             aria-controls="search-suggestions" aria-label="Cerca un luogo o una casata">
+      <button class="icon-btn" id="search-btn" type="button" aria-label="Cerca">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+      <button class="icon-btn route-btn" id="route-btn" type="button"
+              aria-label="Indicazioni" title="Indicazioni">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M21.71 11.29l-9-9a1 1 0 0 0-1.42 0l-9 9a1 1 0 0 0 0 1.42l9 9a1 1 0 0 0 1.42 0l9-9a1 1 0 0 0 0-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 0 1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>
+      </button>
+    </div>
+    <ul id="search-suggestions" class="suggestions" role="listbox" hidden></ul>
+  </div>
+
+  <button class="about-btn" id="about-btn" type="button" aria-label="Informazioni sul progetto" title="Informazioni"
+          aria-haspopup="dialog" aria-controls="about">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M11 7h2v2h-2zm0 4h2v6h-2zm1-9C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>
+  </button>
+
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <div class="about__body">
+      <button class="icon-btn about__close" type="button" aria-label="Chiudi" data-close>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </button>
+      <h1 id="about-title" class="about__title">Mappa di Westeros ed Essos</h1>
+      <p class="about__lead">Una mappa per orientarsi nel mondo del Trono di Spade mentre si guarda la serie:
+        dove sono i luoghi, chi li governa e quanto sono lontani tra loro.</p>
+      <ul class="about__list">
+        <li>Cerca un luogo o una casata, oppure tocca un segnaposto sulla mappa per aprirne la scheda.</li>
+        <li>Nella scheda scegli fino a quale stagione hai visto: quello che succede dopo resta coperto, niente spoiler.</li>
+        <li>Con <strong>Indicazioni</strong> calcoli il viaggio tra due luoghi, a piedi, a cavallo o in drago.</li>
+      </ul>
+      <p class="about__contact" id="about-contact" hidden></p>
+
+      <h2 class="about__h2">Note</h2>
+      <p>Progetto amatoriale, non ufficiale e senza scopo di lucro. Non è affiliato né approvato da HBO,
+        Warner Bros. Discovery o George R.R. Martin.</p>
+      <p><em>A Song of Ice and Fire</em> © George R.R. Martin. <em>Game of Thrones</em> è un marchio di Home Box Office, Inc.</p>
+
+      <h2 class="about__h2">Fonti</h2>
+      <p>La mappa è stata creata a partire dal materiale ufficiale dei libri e della serie TV,
+        prendendo spunto dalle mappe ufficiali e pubbliche del mondo del Trono di Spade.</p>
+      <p class="about__small">Fatto con Leaflet. Caratteri: Cormorant Garamond, Figtree, EB Garamond e Cinzel (SIL Open Font License).</p>
+    </div>
+  </dialog>
+
+  <div id="load-error" class="load-error" hidden>
+    <strong>Impossibile caricare i dati della mappa.</strong>
+    <p>Se hai aperto il file direttamente dal computer, avvia un server locale (vedi README).</p>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

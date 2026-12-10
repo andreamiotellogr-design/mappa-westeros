@@ -1,0 +1,434 @@
+{
+  "_info": "Luoghi della mappa. Coordinate [x, y] in km. I campi 'ruler', 'house' e 'notes' sono liste ordinate per stagione: si mostra l'ultima voce con 'from' <= stagione scelta (situazione all'inizio del primo episodio). Se nessuna voce è ancora valida, si mostra la prima. 'rank': 1 = visibile da lontano, 3 = solo da vicino.",
+  "places": [
+    { "id": "castello-nero", "name": "Castello Nero", "type": "fortress", "region": "La Barriera", "rank": 1, "at": [2607, 6320],
+      "description": "La principale fortezza dei Guardiani della Notte, ai piedi della Barriera. Qui termina a nord la Strada del Re.",
+      "setting": [{ "kind": "wall", "text": "Sulla Barriera, circa a metà" }, { "kind": "road", "text": "Dove finisce a nord la Strada del Re" }],
+      "house": [{ "from": 1, "id": "guardiani" }],
+      "ruler": [
+        { "from": 1, "text": "Jeor Mormont, Lord Comandante" },
+        { "from": 4, "text": "Alliser Thorne, comandante facente funzione" },
+        { "from": 6, "text": "Alliser Thorne, dopo l'ammutinamento contro Jon Snow" },
+        { "from": 7, "text": "Eddison Tollett, Lord Comandante" }
+      ],
+      "notes": [
+        { "from": 2, "text": "Jon Snow e Samwell Tarly prestano giuramento ai Guardiani della Notte. Jon salva il Lord Comandante da un non morto." },
+        { "from": 3, "text": "Il Lord Comandante guida una grande spedizione oltre la Barriera e il castello resta quasi vuoto." },
+        { "from": 4, "text": "Jeor Mormont viene ucciso dai suoi stessi uomini al Forte di Craster. Jon torna dopo aver vissuto tra i bruti." },
+        { "from": 5, "text": "Il castello respinge l'assalto dei bruti. Stannis Baratheon arriva da nord e sconfigge l'esercito di Mance Rayder." },
+        { "from": 6, "text": "Jon viene eletto Lord Comandante e lascia passare i bruti a sud della Barriera. Per questo i confratelli lo pugnalano." },
+        { "from": 7, "text": "Melisandre riporta in vita Jon. Lui impicca i traditori e lascia i Guardiani della Notte." }
+      ] },
+    { "id": "citta-della-talpa", "name": "Città della Talpa", "type": "landmark", "region": "La Barriera", "rank": 3, "at": [2605, 6285],
+      "description": "Villaggio appena a sud di Castello Nero, sulla Strada del Re: gran parte delle case è scavata sotto terra. (Posizione approssimativa: non compare sulla mappa di riferimento.)" },
+    { "id": "forte-orientale", "name": "Forte Orientale", "type": "fortress", "region": "La Barriera", "rank": 2, "at": [2842, 6308], "port": true,
+      "description": "Castello dei Guardiani della Notte all'estremità orientale della Barriera, con un piccolo porto sulla Baia delle Foche.",
+      "setting": [{ "kind": "wall", "text": "All'estremità est della Barriera" }, { "kind": "coast", "text": "Sulla costa: è un porto sul Mare dei Brividi" }],
+      "house": [{ "from": 1, "id": "guardiani" }],
+      "notes": [
+        { "from": 8, "text": "Un tratto della Barriera qui vicino è crollato." }
+      ] },
+    { "id": "torre-delle-ombre", "name": "Torre delle Ombre", "type": "fortress", "region": "La Barriera", "rank": 3, "at": [2363, 6315],
+      "description": "Castello dei Guardiani all'estremità occidentale della Barriera, vicino alle montagne.",
+      "setting": [{ "kind": "wall", "text": "Il castello presidiato più a ovest della Barriera" }],
+      "house": [{ "from": 1, "id": "guardiani" }] },
+    { "id": "forte-della-notte", "name": "Forte della Notte", "type": "ruin", "region": "La Barriera", "rank": 3, "at": [2488, 6320],
+      "description": "Il castello più grande e antico della Barriera, abbandonato da secoli e circondato da leggende oscure." },
+    { "id": "rocca-di-craster", "name": "Rocca di Craster", "type": "landmark", "region": "Oltre la Barriera", "rank": 3, "at": [2493, 6424],
+      "description": "Una fattoria fortificata nella Foresta Stregata, usata come tappa dalle pattuglie dei Guardiani." },
+    { "id": "pugno-dei-primi-uomini", "name": "Pugno dei Primi Uomini", "type": "ruin", "region": "Oltre la Barriera", "rank": 3, "at": [2347, 6549],
+      "description": "Antica collina fortificata dei Primi Uomini che domina la foresta circostante." },
+    { "id": "aspra-dimora", "name": "Aspra Dimora", "type": "ruin", "region": "Oltre la Barriera", "rank": 2, "at": [2934, 6585],
+      "description": "Un insediamento in rovina sulla costa orientale oltre la Barriera, stretto tra il mare e le scogliere.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa nord-orientale, oltre la Barriera" }],
+      "notes": [
+        { "from": 6, "text": "Teatro di un massacro dei bruti da parte degli Estranei." }
+      ] },
+
+    { "id": "grande-inverno", "name": "Grande Inverno", "type": "castle", "region": "Il Nord", "rank": 1, "at": [2212, 5391],
+      "description": "Antica sede della Casa Stark, al centro del Nord. Le sue mura sono riscaldate da sorgenti calde e al suo interno c'è un antico parco degli dei.",
+      "setting": [{ "kind": "road", "text": "Al centro del Nord, sulla Strada del Re" }],
+      "house": [{ "from": 1, "id": "stark" }, { "from": 4, "id": "bolton" }, { "from": 7, "id": "stark" }],
+      "ruler": [
+        { "from": 1, "text": "Eddard Stark" },
+        { "from": 2, "text": "Robb Stark, Re del Nord" },
+        { "from": 3, "text": "Robb Stark, Re del Nord (il castello è in rovina)" },
+        { "from": 4, "text": "Roose Bolton, Protettore del Nord" },
+        { "from": 7, "text": "Jon Snow, Re del Nord" },
+        { "from": 8, "text": "Sansa Stark, Lady di Grande Inverno" }
+      ],
+      "notes": [
+        { "from": 2, "text": "Eddard Stark viene giustiziato ad Approdo del Re. Robb, già proclamato Re del Nord, diventa signore di Grande Inverno." },
+        { "from": 3, "text": "Theon Greyjoy prende il castello con gli uomini di ferro; poi i suoi lo tradiscono e Grande Inverno viene dato alle fiamme. Bran e Rickon fuggono." },
+        { "from": 4, "text": "Alle Nozze Rosse Robb Stark viene ucciso. Roose Bolton, che lo ha tradito, viene nominato Protettore del Nord." },
+        { "from": 5, "text": "Il bastardo Ramsay Snow viene riconosciuto come Ramsay Bolton e i Bolton si stabiliscono a Grande Inverno." },
+        { "from": 6, "text": "Sansa Stark sposa Ramsay a Grande Inverno. Stannis Baratheon viene sconfitto fuori dalle mura e Sansa fugge con Theon." },
+        { "from": 7, "text": "Ramsay uccide il padre e prende il castello, poi perde la Battaglia dei Bastardi: Jon Snow viene proclamato Re del Nord." },
+        { "from": 8, "text": "Jon parte per Roccia del Drago e lascia Grande Inverno a Sansa. Tornano Bran e Arya; Ditocorto viene giustiziato nella sala grande." }
+      ] },
+    { "id": "forte-terrore", "name": "Forte Terrore", "type": "castle", "region": "Il Nord", "rank": 2, "at": [2799, 5531],
+      "description": "Cupa fortezza della Casa Bolton nel Nord orientale, lungo il fiume Acqua Piangente.",
+      "setting": [{ "kind": "river", "text": "Sull'Acqua Piangente, che scorre verso il Mare dei Brividi" }],
+      "house": [{ "from": 1, "id": "bolton" }],
+      "ruler": [
+        { "from": 1, "text": "Roose Bolton" },
+        { "from": 7, "text": "Nessuno: la Casa Bolton è estinta" }
+      ],
+      "notes": [
+        { "from": 4, "text": "Theon Greyjoy, prigioniero di Ramsay, viene torturato fino a perdere la propria identità." },
+        { "from": 7, "text": "Ramsay uccide il padre Roose, poi muore dopo la Battaglia dei Bastardi: la Casa Bolton è estinta." }
+      ] },
+    { "id": "porto-bianco", "name": "Porto Bianco", "type": "city", "region": "Il Nord", "rank": 2, "at": [2508, 4820], "port": true,
+      "description": "La più grande città del Nord, un porto alla foce del Coltello Bianco, affacciato sul Morso.",
+      "setting": [{ "kind": "mouth", "text": "Alla foce del Coltello Bianco, sul Morso" }],
+      "house": [{ "from": 1, "id": "manderly" }],
+      "ruler": [{ "from": 1, "text": "Wyman Manderly" }] },
+    { "id": "moat-cailin", "name": "Moat Cailin", "type": "ruin", "region": "Il Nord", "rank": 2, "at": [2249, 4711],
+      "description": "Antica fortificazione in rovina all'estremità nord dell'Incollatura: controlla l'unica strada asciutta tra il Nord e il Sud.",
+      "setting": [{ "kind": "road", "text": "All'estremità nord dell'Incollatura, sulla sopraelevata della Strada del Re" }],
+      "notes": [
+        { "from": 5, "text": "I Bolton l'hanno strappato agli uomini di ferro." }
+      ] },
+    { "id": "isola-dell-orso", "name": "Isola dell'Orso", "type": "castle", "region": "Il Nord", "rank": 3, "at": [1678, 5973], "port": true,
+      "description": "Isola boscosa e fredda nella Baia di Ghiaccio, sede della Casa Mormont.",
+      "setting": [{ "kind": "island", "text": "Isola al largo della costa nord-occidentale" }],
+      "house": [{ "from": 1, "id": "mormont" }],
+      "ruler": [
+        { "from": 1, "text": "Casa Mormont (l'erede, Jorah Mormont, è in esilio)" },
+        { "from": 6, "text": "Lyanna Mormont" }
+      ] },
+    { "id": "ultimo-focolare", "name": "Ultimo Focolare", "type": "castle", "region": "Il Nord", "rank": 3, "at": [2747, 5869],
+      "description": "Sede della Casa Umber, l'ultima grande fortezza del Nord prima della Barriera.",
+      "house": [{ "from": 1, "id": "umber" }],
+      "ruler": [
+        { "from": 1, "text": "Grande Jon Umber" },
+        { "from": 6, "text": "Piccolo Jon Umber" },
+        { "from": 7, "text": "Ned Umber" }
+      ] },
+    { "id": "karhold", "name": "Karhold", "type": "castle", "region": "Il Nord", "rank": 3, "at": [3204, 5801], "port": true,
+      "description": "Sede della Casa Karstark, sulla costa orientale del Nord.",
+      "house": [{ "from": 1, "id": "karstark" }],
+      "ruler": [
+        { "from": 1, "text": "Rickard Karstark" },
+        { "from": 4, "text": "Casa Karstark" },
+        { "from": 6, "text": "Harald Karstark" },
+        { "from": 7, "text": "Alys Karstark" }
+      ] },
+    { "id": "deepwood-motte", "name": "Deepwood Motte", "type": "castle", "region": "Il Nord", "rank": 3, "at": [1740, 5614],
+      "description": "Castello di legno della Casa Glover, nel mezzo della Foresta del Lupo.",
+      "ruler": [{ "from": 1, "text": "Robett Glover" }] },
+
+    { "id": "piazza-di-torrhen", "name": "Piazza di Torrhen", "type": "castle", "region": "Il Nord", "rank": 3, "at": [1806, 5200],
+      "description": "Castello della Casa Tallhart, a sud-ovest di Grande Inverno, accanto a un lago." },
+    { "id": "torre-delle-acque-grigie", "name": "Torre delle Acque Grigie", "type": "castle", "region": "Il Nord", "rank": 3, "at": [2190, 4420],
+      "description": "Sede della Casa Reed, nascosta nelle paludi dell'Incollatura: si dice che si sposti. (Posizione approssimativa: non compare sulla mappa di riferimento.)" },
+    { "id": "torri-gemelle", "name": "Le Torri Gemelle", "type": "castle", "region": "Terre dei Fiumi", "rank": 2, "at": [2081,  4094],
+      "description": "Due castelli uniti da un ponte sulla Forca Verde: chi vuole attraversare il fiume deve pagare il pedaggio alla Casa Frey.",
+      "setting": [{ "kind": "river", "text": "Due torri ai lati della Forca Verde, unite da un ponte" }],
+      "house": [{ "from": 1, "id": "frey" }],
+      "ruler": [
+        { "from": 1, "text": "Walder Frey" },
+        { "from": 7, "text": "Nessuno: Walder Frey è stato ucciso" }
+      ],
+      "notes": [
+        { "from": 2, "text": "Catelyn Stark ottiene il passaggio sul ponte dei Frey promettendo che Robb e Arya sposeranno due figli di Walder Frey." },
+        { "from": 4, "text": "Alle Nozze Rosse Robb Stark, sua madre Catelyn e sua moglie Talisa vengono uccisi durante le nozze di Edmure Tully." },
+        { "from": 7, "text": "Arya Stark uccide Walder Frey nel suo castello." },
+        { "from": 8, "text": "Arya, con il volto di Walder Frey, avvelena tutti gli uomini della casata." }
+      ] },
+    { "id": "delta-delle-acque", "name": "Delta delle Acque", "type": "castle", "region": "Terre dei Fiumi", "rank": 2, "at": [2002, 3546],
+      "description": "Sede della Casa Tully, costruita alla confluenza di due fiumi e protetta dall'acqua su tre lati.",
+      "setting": [{ "kind": "confluence", "between": ["Forca Rossa, alto corso", "Tumblestone"], "text": "Alla confluenza tra la Forca Rossa e il Tumblestone" }],
+      "house": [{ "from": 1, "id": "tully" }, { "from": 7, "id": "frey" }],
+      "ruler": [
+        { "from": 1, "text": "Hoster Tully" },
+        { "from": 4, "text": "Edmure Tully, prigioniero dei Frey" },
+        { "from": 7, "text": "Casa Frey" }
+      ],
+      "notes": [
+        { "from": 4, "text": "Muore Lord Hoster Tully. Robb Stark giustizia Rickard Karstark, che aveva ucciso due prigionieri Lannister." },
+        { "from": 7, "text": "Jaime Lannister costringe Edmure Tully a far arrendere il castello ai Frey. Il Pesce Nero muore combattendo." }
+      ] },
+    { "id": "harrenhal", "name": "Harrenhal", "type": "castle", "region": "Terre dei Fiumi", "rank": 2, "at": [2451, 3436],
+      "description": "Il castello più grande dei Sette Regni, sulla riva dell'Occhio degli Dei. Le sue torri furono fuse dal fuoco di drago e si dice che porti sfortuna a chi lo possiede.",
+      "setting": [{ "kind": "lake", "text": "Sulla sponda nord dell'Occhio degli Dèi", "side": "north" }],
+      "ruler": [
+        { "from": 1, "text": "Nessun lord" },
+        { "from": 3, "text": "Petyr Baelish (titolo)" },
+        { "from": 8, "text": "Nessun lord" }
+      ],
+      "notes": [
+        { "from": 3, "text": "Arya Stark serve Tywin Lannister come coppiera. Jaqen H'ghar uccide per lei." },
+        { "from": 4, "text": "Jaime Lannister e Brienne arrivano come prigionieri dei Bolton. Jaime ha perso la mano lungo la strada e salva Brienne dall'orso." }
+      ] },
+    { "id": "inn-at-the-crossroads", "name": "Locanda dell'Incrocio", "type": "landmark", "region": "Terre dei Fiumi", "rank": 3, "at": [2529, 3604],
+      "description": "La locanda dove si incrociano la Strada del Re, la Strada del Fiume e la Strada Alta, vicino al Tridente." },
+    { "id": "stoney-sept", "name": "Stoney Sept", "type": "city", "region": "Terre dei Fiumi", "rank": 3, "at": [2075, 3199],
+      "description": "Città sulle colline vicino alle sorgenti delle Rapide Nere: qui la Strada dell'Oro attraversa il fiume." },
+    { "id": "saltpans", "name": "Saltpans", "type": "city", "region": "Terre dei Fiumi", "rank": 3, "at": [2775, 3412], "port": true,
+      "description": "Piccola città portuale alla foce del Tridente, sulla Baia dei Granchi.",
+      "setting": [{ "kind": "mouth", "text": "Alla foce del Tridente, sulla Baia dei Granchi" }] },
+
+    { "id": "nido-dell-aquila", "name": "Nido dell'Aquila", "type": "castle", "region": "La Valle", "rank": 2, "at": [2914, 3880],
+      "description": "Sede della Casa Arryn, arroccata in cima a una vetta dei Monti della Luna e considerata imprendibile.",
+      "setting": [{ "kind": "road", "text": "Sulla Lancia del Gigante, alla fine della Strada Alta" }],
+      "house": [{ "from": 1, "id": "arryn" }],
+      "ruler": [
+        { "from": 1, "text": "Lysa Arryn, reggente per il figlio Robin" },
+        { "from": 5, "text": "Robin Arryn, con Petyr Baelish come Lord Protettore" },
+        { "from": 8, "text": "Robin Arryn" }
+      ],
+      "notes": [
+        { "from": 2, "text": "Tyrion Lannister viene chiuso nelle celle del cielo. Chiede un processo per combattimento e Bronn vince per lui." },
+        { "from": 5, "text": "Lysa Arryn sposa Ditocorto e tenta di uccidere Sansa. Ditocorto la spinge giù dalla Porta della Luna." },
+        { "from": 7, "text": "Ditocorto porta i cavalieri della Valle alla Battaglia dei Bastardi, in aiuto di Jon e Sansa." }
+      ] },
+    { "id": "porta-insanguinata", "name": "Porta Insanguinata", "type": "castle", "region": "La Valle", "rank": 3, "at": [2791, 3778],
+      "description": "Fortezza all'uscita del passo montano che porta nella Valle, sulla Strada Alta." },
+    { "id": "pietra-di-runa", "name": "Pietra di Runa", "type": "castle", "region": "La Valle", "rank": 3, "at": [3376, 3797],
+      "description": "Sede della Casa Royce, sulla costa orientale della Valle.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa est della Valle" }] },
+    { "id": "citta-del-gabbiano", "name": "Città del Gabbiano", "type": "city", "region": "La Valle", "rank": 3, "at": [3354, 3703], "port": true,
+      "description": "Città portuale sulla costa sud della penisola della Valle, affacciata sulla Baia dei Granchi.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa sud della Valle, sulla Baia dei Granchi" }],
+      "house": [{ "from": 1, "id": "arryn" }] },
+
+    { "id": "approdo-del-re", "name": "Approdo del Re", "type": "city", "region": "Terre della Corona", "rank": 1, "at": [2810, 3002], "port": true,
+      "description": "La capitale dei Sette Regni, alla foce delle Rapide Nere. Qui si trovano la Fortezza Rossa, con il Trono di Spade, e il Grande Tempio di Baelor.",
+      "setting": [{ "kind": "coast", "text": "Sulla Baia delle Acque Nere, sulla costa est" }, { "kind": "road", "text": "Dove si incontrano la Strada del Re, la Strada delle Rose e la Strada dell'Oro" }],
+      "house": [{ "from": 1, "id": "baratheon" }, { "from": 7, "id": "lannister" }],
+      "ruler": [
+        { "from": 1, "text": "Re Robert Baratheon" },
+        { "from": 2, "text": "Re Joffrey Baratheon" },
+        { "from": 5, "text": "Re Tommen Baratheon" },
+        { "from": 7, "text": "Regina Cersei Lannister" }
+      ],
+      "notes": [
+        { "from": 2, "text": "Re Robert muore dopo una battuta di caccia. Joffrey sale al trono e fa decapitare Eddard Stark davanti al Grande Tempio di Baelor." },
+        { "from": 3, "text": "Nella battaglia delle Acque Nere la città respinge Stannis Baratheon, grazie all'altofuoco di Tyrion e all'arrivo di Tywin Lannister e dei Tyrell." },
+        { "from": 4, "text": "Tywin Lannister governa come Primo Cavaliere. Tyrion sposa Sansa Stark e Joffrey si fidanza con Margaery Tyrell." },
+        { "from": 5, "text": "Joffrey muore avvelenato alle sue nozze. Tyrion, accusato e condannato, uccide il padre Tywin e fugge con l'aiuto di Varys." },
+        { "from": 6, "text": "L'Alto Passero e il Credo Militante prendono potere in città. Cersei viene imprigionata e costretta alla camminata dell'espiazione." },
+        { "from": 7, "text": "Cersei distrugge il Grande Tempio di Baelor con l'altofuoco. Re Tommen si getta da una finestra e Cersei viene incoronata regina." },
+        { "from": 8, "text": "Nella Fossa dei Draghi Jon e Daenerys mostrano a Cersei un non morto. Lei promette aiuto contro gli Estranei, ma non ha intenzione di mandarlo." }
+      ] },
+    { "id": "roccia-del-drago", "name": "Roccia del Drago", "type": "castle", "region": "Terre della Corona", "rank": 2, "at": [3261,  3234], "port": true,
+      "description": "Isola vulcanica all'ingresso della Baia delle Acque Nere. Antica fortezza dei Targaryen, costruita con pietra lavorata dai draghi e ricca di vetro di drago.",
+      "setting": [{ "kind": "island", "text": "Isola all'imbocco della Baia delle Acque Nere" }],
+      "house": [{ "from": 1, "id": "baratheon" }, { "from": 6, "id": null }, { "from": 8, "id": "targaryen" }],
+      "ruler": [
+        { "from": 1, "text": "Stannis Baratheon" },
+        { "from": 5, "text": "Stannis Baratheon (partito per la Barriera)" },
+        { "from": 6, "text": "Disabitata" },
+        { "from": 8, "text": "Daenerys Targaryen" }
+      ],
+      "notes": [
+        { "from": 3, "text": "Stannis si proclama re e, con Melisandre, brucia le statue dei Sette. Salpa contro Approdo del Re e perde la flotta alle Acque Nere." },
+        { "from": 4, "text": "Davos Seaworth libera Gendry, che Melisandre voleva sacrificare." },
+        { "from": 5, "text": "Grazie a un prestito della Banca di Ferro, Stannis salpa con il suo esercito verso la Barriera." },
+        { "from": 8, "text": "Daenerys sbarca e ne fa la sua base. Qui incontra Jon Snow, che trova sotto l'isola una miniera di vetro di drago." }
+      ] },
+    { "id": "driftmark", "name": "Driftmark", "type": "castle", "region": "Terre della Corona", "rank": 3, "at": [3147, 3189],
+      "description": "Isola vicino a Roccia del Drago, sede della Casa Velaryon. (Sulla mappa di riferimento è un'isola senza nome a sud-ovest di Roccia del Drago.)",
+      "setting": [{ "kind": "island", "text": "Isola accanto a Roccia del Drago" }] },
+    { "id": "castel-granito", "name": "Castel Granito", "type": "castle", "region": "Terre dell'Ovest", "rank": 2, "at": [1324,  3178],
+      "description": "Sede della Casa Lannister, scavata in un enorme promontorio di roccia sul Mare del Tramonto. Sotto di essa si trovano le miniere d'oro della famiglia.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa ovest, affacciato sul Mare del Tramonto" }],
+      "house": [{ "from": 1, "id": "lannister" }],
+      "ruler": [
+        { "from": 1, "text": "Tywin Lannister" },
+        { "from": 5, "text": "Cersei Lannister" }
+      ],
+      "notes": [
+        { "from": 5, "text": "Tywin Lannister viene ucciso dal figlio Tyrion ad Approdo del Re. Il castello passa a Cersei." },
+        { "from": 8, "text": "Gli Immacolati di Daenerys prendono il castello, quasi vuoto: l'esercito Lannister era partito per Alto Giardino." }
+      ] },
+    { "id": "lannisport", "name": "Lannisport", "type": "city", "region": "Terre dell'Ovest", "rank": 3, "labelSide": "left", "at": [1331,  3155], "port": true,
+      "description": "Grande città portuale delle Terre dell'Ovest, ai piedi di Castel Granito.",
+      "setting": [{ "kind": "coast", "text": "Accanto a Castel Granito, sulla costa ovest" }],
+      "house": [{ "from": 1, "id": "lannister" }] },
+    { "id": "golden-tooth", "name": "Zanna Dorata", "type": "castle", "region": "Terre dell'Ovest", "rank": 3, "at": [1735, 3360],
+      "description": "Fortezza su un passo tra le colline, a guardia della strada tra le Terre dei Fiumi e le Terre dell'Ovest." },
+    { "id": "deep-den", "name": "Deep Den", "type": "castle", "region": "Terre dell'Ovest", "rank": 3, "at": [1789, 3080],
+      "description": "Castello delle Terre dell'Ovest sulla Strada dell'Oro, tra Approdo del Re e Castel Granito." },
+    { "id": "pyke", "name": "Pyke", "type": "castle", "region": "Isole di Ferro", "rank": 2, "at": [1340, 3821], "port": true,
+      "description": "Sede della Casa Greyjoy: torri costruite su scogli in mezzo al mare e collegate da ponti sospesi.",
+      "setting": [{ "kind": "island", "text": "Sulle Isole di Ferro, al largo della costa ovest" }],
+      "house": [{ "from": 1, "id": "greyjoy" }],
+      "ruler": [
+        { "from": 1, "text": "Balon Greyjoy, re delle Isole di Ferro" },
+        { "from": 7, "text": "Euron Greyjoy, re delle Isole di Ferro" }
+      ],
+      "notes": [
+        { "from": 3, "text": "Theon torna a casa dopo anni come ostaggio degli Stark. Il padre lo manda a razziare il Nord." },
+        { "from": 7, "text": "Euron Greyjoy uccide il fratello Balon e prende la Corona di Sale. Yara e Theon fuggono con le navi migliori." }
+      ] },
+    { "id": "alto-giardino", "name": "Alto Giardino", "type": "castle", "region": "Altopiano", "rank": 2, "at": [1672, 2270],
+      "description": "Sede della Casa Tyrell nel cuore dell'Altopiano, la regione più fertile di Westeros, tra giardini e frutteti.",
+      "setting": [{ "kind": "river", "text": "Sul Mander, su una collina" }],
+      "house": [{ "from": 1, "id": "tyrell" }, { "from": 8, "id": "lannister" }],
+      "ruler": [
+        { "from": 1, "text": "Mace Tyrell" },
+        { "from": 7, "text": "Olenna Tyrell" },
+        { "from": 8, "text": "Nelle mani dei Lannister" }
+      ],
+      "notes": [
+        { "from": 7, "text": "Mace, Loras e Margaery Tyrell muoiono nell'esplosione del Grande Tempio. Della casata resta solo Olenna." },
+        { "from": 8, "text": "Jaime Lannister conquista il castello. Olenna beve il veleno e confessa di aver ucciso Joffrey." }
+      ] },
+    { "id": "bitterbridge", "name": "Ponte Amaro", "type": "castle", "region": "Altopiano", "rank": 3, "at": [2112, 2590],
+      "description": "Castello sul ponte dove la Strada delle Rose attraversa il Mander.",
+      "setting": [{ "kind": "river", "text": "Dove la Strada delle Rose attraversa il Mander" }] },
+    { "id": "vecchia-citta", "name": "Vecchia Città", "type": "city", "region": "Altopiano", "rank": 2, "at": [1312,  1825], "port": true,
+      "description": "La città più antica di Westeros, alla foce del Vino di Miele. Ospita la Cittadella, dove si formano i maestri, e l'Alta Torre, il faro-fortezza dei Hightower.",
+      "setting": [{ "kind": "mouth", "text": "Alla foce del Vino di Miele, sulla costa sud-ovest" }],
+      "notes": [
+        { "from": 7, "text": "Samwell Tarly arriva con Gilly per studiare alla Cittadella e diventare maestro." },
+        { "from": 8, "text": "Sam guarisce Jorah Mormont dal morbo grigio. Gilly scopre che Rhaegar Targaryen aveva annullato il primo matrimonio per risposarsi in segreto." }
+      ] },
+    { "id": "collina-del-corno", "name": "Collina del Corno", "type": "castle", "region": "Altopiano", "rank": 3, "at": [1662, 2088],
+      "description": "Sede della Casa Tarly, nell'Altopiano meridionale, ai margini di una foresta.",
+      "house": [{ "from": 1, "id": "tarly" }],
+      "ruler": [
+        { "from": 1, "text": "Randyll Tarly" },
+        { "from": 8, "text": "Nessuno: Randyll e Dickon Tarly sono morti" }
+      ] },
+
+    { "id": "nightsong", "name": "Nightsong", "type": "castle", "region": "Altopiano", "rank": 3, "at": [2059, 2012],
+      "description": "Castello della Casa Caron, nelle Marche di Dorne, all'imbocco settentrionale del Passo del Principe." },
+    { "id": "capo-tempesta", "name": "Capo Tempesta", "type": "castle", "region": "Terre della Tempesta", "rank": 2, "at": [3045, 2414], "port": true,
+      "description": "Sede della Casa Baratheon: un'enorme torre rotonda costruita per resistere alle tempeste della Baia dei Naufragi.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa est, affacciato sulla Baia dei Naufragi" }, { "kind": "road", "text": "Dove finisce a sud la Strada del Re" }],
+      "house": [{ "from": 1, "id": "baratheon" }],
+      "ruler": [
+        { "from": 1, "text": "Renly Baratheon" },
+        { "from": 3, "text": "Stannis Baratheon" },
+        { "from": 6, "text": "Nessun lord" }
+      ],
+      "notes": [{ "from": 3, "text": "Renly Baratheon viene ucciso da un'ombra evocata da Melisandre. Stannis ottiene il castello." }] },
+    { "id": "tarth", "name": "Tarth", "type": "castle", "region": "Terre della Tempesta", "rank": 3, "at": [3407, 2498], "port": true,
+      "description": "Detta \"Isola Zaffiro\" per il colore delle sue acque, è la sede della Casa Tarth.",
+      "setting": [{ "kind": "island", "text": "Isola a est delle Terre della Tempesta" }],
+      "house": [{ "from": 1, "id": "tarth" }],
+      "ruler": [{ "from": 1, "text": "Selwyn Tarth" }] },
+
+    { "id": "lancia-del-sole", "name": "Lancia del Sole", "type": "castle", "region": "Dorne", "rank": 2, "at": [3194,  1473], "port": true,
+      "description": "Sede della Casa Martell e capitale di Dorne, sulla costa orientale.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa est di Dorne" }],
+      "house": [{ "from": 1, "id": "martell" }],
+      "ruler": [
+        { "from": 1, "text": "Doran Martell, principe di Dorne" },
+        { "from": 7, "text": "Ellaria Sand" },
+        { "from": 8, "text": "Nessun sovrano noto" }
+      ],
+      "notes": [
+        { "from": 5, "text": "Il principe Oberyn Martell muore ad Approdo del Re, nel duello per il processo di Tyrion." },
+        { "from": 6, "text": "Jaime e Bronn vengono a riprendere Myrcella. Ellaria Sand la avvelena mentre parte." },
+        { "from": 7, "text": "Ellaria Sand e le Serpi della Sabbia uccidono il principe Doran e prendono il potere." },
+        { "from": 8, "text": "La flotta di Dorne viene distrutta in mare da Euron Greyjoy. Ellaria è prigioniera di Cersei." }
+      ] },
+    { "id": "stelle-al-tramonto", "name": "Stelle al Tramonto", "type": "castle", "region": "Dorne", "rank": 3, "at": [1778, 1700],
+      "description": "Sede della Casa Dayne, sulla costa ovest di Dorne, alla foce del Torentine.",
+      "setting": [{ "kind": "river", "text": "Sul Torentine, nella Dorne occidentale" }] },
+    { "id": "skyreach", "name": "Skyreach", "type": "castle", "region": "Dorne", "rank": 3, "at": [2049, 1800],
+      "description": "Castello della Casa Fowler, all'uscita meridionale del Passo del Principe." },
+    { "id": "kingsgrave", "name": "Kingsgrave", "type": "castle", "region": "Dorne", "rank": 3, "at": [2151, 1911],
+      "description": "Castello della Casa Manwoody, sulle montagne a est del Passo del Principe, sulla strada per Yronwood." },
+    { "id": "yronwood", "name": "Yronwood", "type": "castle", "region": "Dorne", "rank": 3, "at": [2423, 1774],
+      "description": "Sede della Casa Yronwood, una delle più potenti di Dorne, alla fine della Strada delle Ossa." },
+    { "id": "giardini-dell-acqua", "name": "Giardini dell'Acqua", "type": "castle", "region": "Dorne", "rank": 3, "labelSide": "left", "at": [3176,  1458],
+      "description": "Palazzo di marmo con vasche e fontane sulla costa di Dorne, residenza della Casa Martell.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa, vicino a Lancia del Sole" }],
+      "house": [{ "from": 1, "id": "martell" }] },
+
+    { "id": "braavos", "name": "Braavos", "type": "city", "region": "Città Libere", "rank": 1, "at": [4030, 4168], "port": true,
+      "description": "La più potente delle Città Libere, costruita su isole in una laguna e protetta dal Titano. Qui ha sede la Banca di Ferro.",
+      "setting": [{ "kind": "coast", "text": "Su una laguna all'estremo nord-ovest di Essos" }],
+      "ruler": [{ "from": 1, "text": "Il Signore del Mare" }],
+      "notes": [
+        { "from": 5, "text": "Stannis Baratheon e Davos ottengono un prestito dalla Banca di Ferro." },
+        { "from": 6, "text": "Arya Stark entra nella Casa del Bianco e del Nero per diventare una degli Uomini Senza Volto." },
+        { "from": 7, "text": "Arya sconfigge la Bambina, rinuncia agli Uomini Senza Volto e torna a Westeros." }
+      ] },
+    { "id": "pentos", "name": "Pentos", "type": "city", "region": "Città Libere", "rank": 1, "at": [4032,  2955], "port": true,
+      "description": "Città Libera mercantile sulla costa del Mare Stretto, di fronte a Westeros.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa del Mare Stretto, di fronte alle Terre della Corona" }],
+      "ruler": [{ "from": 1, "text": "I magistri, i mercanti più ricchi" }] },
+    { "id": "myr", "name": "Myr", "type": "city", "region": "Città Libere", "rank": 2, "at": [4311, 2145], "port": true,
+      "description": "Città Libera nota per i suoi artigiani, le lenti e i tappeti.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa, a sud di Pentos" }] },
+    { "id": "lys", "name": "Lys", "type": "city", "region": "Città Libere", "rank": 2, "at": [4020, 1407], "port": true,
+      "description": "Città Libera su un'isola meridionale, famosa per i suoi piaceri e i suoi veleni.",
+      "setting": [{ "kind": "island", "text": "Isola a sud di Myr" }] },
+    { "id": "tyrosh", "name": "Tyrosh", "type": "city", "region": "Città Libere", "rank": 2, "at": [3778, 2106], "port": true,
+      "description": "Città Libera su un'isola vicino alle Stepstones, nota per i mercenari e le tinture.",
+      "setting": [{ "kind": "island", "text": "Isola tra Myr e i Gradini di Pietra" }] },
+    { "id": "volantis", "name": "Volantis", "type": "city", "region": "Città Libere", "rank": 1, "at": [5270, 1457], "port": true,
+      "description": "La più antica e popolosa delle Città Libere, alla foce del Rhoyne: il fiume la divide in due e il Lungo Ponte la riunisce.",
+      "setting": [{ "kind": "mouth", "text": "Alla foce della Rhoyne, sul Mare dell'Estate" }],
+      "ruler": [{ "from": 1, "text": "I tre triarchi" }] },
+    { "id": "norvos", "name": "Norvos", "type": "city", "region": "Città Libere", "rank": 3, "at": [4779, 3399],
+      "description": "Città Libera tra le colline dell'entroterra, governata da un ordine di sacerdoti.",
+      "setting": [{ "kind": "river", "text": "Sulla Noyne, affluente della Rhoyne" }] },
+    { "id": "qohor", "name": "Qohor", "type": "city", "region": "Città Libere", "rank": 3, "at": [5136, 3480],
+      "description": "Città Libera ai margini di una grande foresta, famosa per i suoi fabbri.",
+      "setting": [{ "kind": "river", "text": "Sulla Qhoyne, affluente della Rhoyne" }] },
+    { "id": "lorath", "name": "Lorath", "type": "city", "region": "Città Libere", "rank": 3, "at": [4659, 4030], "port": true,
+      "description": "La più piccola delle Città Libere, su un gruppo di isole a est di Braavos. (Posizione approssimativa: sulla mappa di riferimento non c'è il nome, è un'isola senza nome a est di Braavos.)",
+      "setting": [{ "kind": "island", "text": "Isole a est di Braavos" }] },
+    { "id": "chroyane", "name": "Chroyane", "type": "ruin", "region": "Essos", "rank": 3, "at": [4981, 2270],
+      "description": "Rovine di un'antica città sul Rhoyne, avvolte dalle nebbie.",
+      "setting": [{ "kind": "river", "text": "Sulla Rhoyne" }] },
+    { "id": "valyria", "name": "Valyria", "type": "ruin", "region": "Valyria", "rank": 2, "at": [6045, 525],
+      "description": "Rovine dell'antica capitale dell'impero valyriano, distrutta secoli fa dal Disastro. Il Mare Fumante che la circonda è considerato maledetto." },
+
+    { "id": "vaes-dothrak", "name": "Vaes Dothrak", "type": "city", "region": "Mare Dothraki", "rank": 1, "at": [8621, 3448],
+      "description": "L'unica città dei Dothraki, ai piedi della Madre delle Montagne. Al suo interno è vietato versare sangue.",
+      "setting": [{ "kind": null, "text": "Nel Mare Dothraki, ai piedi della Madre delle Montagne" }],
+      "ruler": [{ "from": 1, "text": "Le dosh khaleen, vedove dei khal" }],
+      "notes": [
+        { "from": 2, "text": "Khal Drogo incorona Viserys Targaryen con l'oro fuso." },
+        { "from": 7, "text": "Daenerys dà alle fiamme il tempio dei khal e si mette a capo dei Dothraki." }
+      ] },
+    { "id": "astapor", "name": "Astapor", "type": "city", "region": "Baia degli Schiavisti", "rank": 2, "at": [7323, 1330], "port": true,
+      "description": "Città di mattoni rossi sulla Baia degli Schiavisti, famosa per l'addestramento degli Immacolati.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa della Baia degli Schiavisti, la città più a sud" }],
+      "ruler": [
+        { "from": 1, "text": "I Buoni Padroni" },
+        { "from": 4, "text": "Liberata da Daenerys Targaryen" },
+        { "from": 6, "text": "Di nuovo nelle mani dei padroni" }
+      ],
+      "notes": [
+        { "from": 4, "text": "Daenerys ha liberato gli Immacolati." }
+      ] },
+    { "id": "yunkai", "name": "Yunkai", "type": "city", "region": "Baia degli Schiavisti", "rank": 2, "at": [7414,  1809], "port": true,
+      "description": "Città di mattoni gialli sulla Baia degli Schiavisti, nota per il commercio di schiavi.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa della Baia degli Schiavisti, tra Astapor e Meereen" }],
+      "ruler": [
+        { "from": 1, "text": "I Saggi Padroni" },
+        { "from": 4, "text": "Si è arresa a Daenerys Targaryen" },
+        { "from": 6, "text": "Di nuovo nelle mani dei padroni" }
+      ] },
+    { "id": "meereen", "name": "Meereen", "type": "city", "region": "Baia degli Schiavisti", "rank": 1, "at": [7562, 1968], "port": true,
+      "description": "La più grande città della Baia degli Schiavisti, dominata da un'enorme piramide.",
+      "setting": [{ "kind": "coast", "text": "Sulla costa della Baia degli Schiavisti, la città più a nord" }],
+      "house": [{ "from": 1, "id": null }, { "from": 5, "id": "targaryen" }],
+      "ruler": [
+        { "from": 1, "text": "I Grandi Padroni" },
+        { "from": 5, "text": "Daenerys Targaryen" },
+        { "from": 6, "text": "Tyrion Lannister, in assenza di Daenerys" },
+        { "from": 7, "text": "Daario Naharis, per conto di Daenerys" }
+      ],
+      "notes": [
+        { "from": 5, "text": "Daenerys conquista la città e fa crocifiggere 163 padroni. Decide di restare a governarla." },
+        { "from": 6, "text": "I Figli dell'Arpia uccidono gli Immacolati di notte. Nell'arena Drogon salva Daenerys e la porta via." },
+        { "from": 7, "text": "Daenerys torna con un'orda dothraki. I draghi distruggono la flotta dei padroni e lei salpa per Westeros." }
+      ] },
+    { "id": "qarth", "name": "Qarth", "type": "city", "region": "Essos orientale", "rank": 1, "at": [9732,  921], "port": true,
+      "description": "Ricchissima città portuale all'estremità sud-orientale di Essos, all'incrocio delle rotte commerciali tra i mari.",
+      "setting": [{ "kind": "coast", "text": "Sullo stretto tra il Mare dell'Estate e il Mare di Giada" }],
+      "ruler": [{ "from": 1, "text": "I Tredici, i mercanti più potenti" }] },
+    { "id": "isole-dell-estate", "name": "Isole dell'Estate", "type": "unmapped", "region": "Mare dell'Estate", "rank": 1, "at": [3700, 120],
+      "description": "Tutti sanno che sono da queste parti, più a sud, oltre il bordo della mappa: è la terra dei velieri-cigno e degli arcieri con l'arco di legno dorato. Eppure nessuna mappa del mondo conosciuto le ha mai segnate." }
+  ]
+}
