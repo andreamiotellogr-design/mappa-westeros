@@ -116,6 +116,10 @@ function imageExists(url) {
   });
 }
 
+// Le figure disegnate qui (lupo, drago…) sono troppo povere: in attesa degli stemmi nuovi
+// si mostra solo lo scudo con il colore del campo.
+const SHOW_DRAWN_GLYPHS = false;
+
 let uid = 0;
 
 /** Restituisce l'SVG dello stemma di una casata. */
@@ -125,7 +129,7 @@ export function sigilSvg(house, size = 48) {
     return `<img class="sigil sigil--image" src="${local}" width="${size}" height="${Math.round(size * 1.2)}" alt="Stemma di ${house.name}">`;
   }
   const { glyph, field, charge } = house.sigil;
-  const draw = GLYPHS[glyph] ?? GLYPHS.plain;
+  const draw = SHOW_DRAWN_GLYPHS ? (GLYPHS[glyph] ?? GLYPHS.plain) : GLYPHS.plain;
   const clip = `sigil-clip-${uid++}`;
   return `<svg class="sigil" viewBox="0 0 100 120" width="${size}" height="${Math.round(size * 1.2)}" role="img" aria-label="Stemma di ${house.name}">
     <defs><clipPath id="${clip}"><path d="${SHIELD}"/></clipPath></defs>
