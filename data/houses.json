@@ -2,7 +2,7 @@
   "_info": "Casate. Lo stemma è una versione semplificata disegnata da codice (js/ui/sigils.js): 'glyph' è il simbolo, 'field' e 'charge' i colori di sfondo e simbolo. 'head' segue le stesse regole per stagione dei luoghi.",
   "houses": [
     { "id": "stark", "name": "Casa Stark", "motto": "L'inverno sta arrivando", "seat": "grande-inverno", "region": "Il Nord",
-      "sigil": { "glyph": "wolf", "field": "#eceeef", "charge": "#6f767d" },
+      "sigil": { "image": "data/stemmi/stark.png", "glyph": "wolf", "field": "#f8f4ec", "charge": "#6f767d" },
       "head": [
         { "from": 1, "text": "Eddard Stark" },
         { "from": 2, "text": "Robb Stark, Re del Nord" },
@@ -11,13 +11,13 @@
         { "from": 8, "text": "Sansa Stark, Lady di Grande Inverno" }
       ] },
     { "id": "lannister", "name": "Casa Lannister", "motto": "Udite il mio ruggito!", "seat": "castel-granito", "region": "Terre dell'Ovest",
-      "sigil": { "glyph": "lion", "field": "#9b1c1f", "charge": "#e2b13c" },
+      "sigil": { "image": "data/stemmi/lannister.png", "glyph": "lion", "field": "#ac181c", "charge": "#e2b13c" },
       "head": [
         { "from": 1, "text": "Tywin Lannister" },
         { "from": 5, "text": "Cersei Lannister" }
       ] },
     { "id": "baratheon", "name": "Casa Baratheon", "motto": "Nostra è la furia", "seat": "capo-tempesta", "region": "Terre della Tempesta",
-      "sigil": { "glyph": "stag", "field": "#f0c330", "charge": "#1d1d1d" },
+      "sigil": { "image": "data/stemmi/baratheon.png", "glyph": "stag", "field": "#fcc81c", "charge": "#1d1d1d" },
       "head": [
         { "from": 1, "text": "Re Robert Baratheon" },
         { "from": 2, "text": "Contesa tra Joffrey, Stannis e Renly" },
@@ -27,13 +27,13 @@
         { "from": 7, "text": "Nessun erede legittimo noto" }
       ] },
     { "id": "targaryen", "name": "Casa Targaryen", "motto": "Fuoco e sangue", "seat": "roccia-del-drago", "region": "In esilio a Essos",
-      "sigil": { "glyph": "dragon", "field": "#161616", "charge": "#c0221e" },
+      "sigil": { "image": "data/stemmi/targaryen.png", "glyph": "dragon", "field": "#141414", "charge": "#c0221e" },
       "head": [
         { "from": 1, "text": "Viserys Targaryen, in esilio" },
         { "from": 2, "text": "Daenerys Targaryen" }
       ] },
     { "id": "tully", "name": "Casa Tully", "motto": "Famiglia, dovere, onore", "seat": "delta-delle-acque", "region": "Terre dei Fiumi",
-      "sigil": { "glyph": "fish", "field": "#2c5aa0", "charge": "#d3d7dc" },
+      "sigil": { "image": "data/stemmi/tully.png", "glyph": "fish", "field": "#9c1c24", "charge": "#d3d7dc" },
       "head": [
         { "from": 1, "text": "Hoster Tully" },
         { "from": 4, "text": "Edmure Tully, prigioniero dei Frey" }

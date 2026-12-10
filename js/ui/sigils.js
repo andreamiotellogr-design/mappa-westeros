@@ -116,9 +116,11 @@ function imageExists(url) {
   });
 }
 
-// Le figure disegnate qui (lupo, drago…) sono troppo povere: in attesa degli stemmi nuovi
-// si mostra solo lo scudo con il colore del campo.
+// Le figure disegnate qui (lupo, drago…) sono troppo povere: le casate senza stemma illustrato
+// mostrano solo lo scudo con il colore del campo.
 const SHOW_DRAWN_GLYPHS = false;
+
+const IMAGE_LIFT = 12;
 
 let uid = 0;
 
@@ -128,14 +130,20 @@ export function sigilSvg(house, size = 48) {
   if (local) {
     return `<img class="sigil sigil--image" src="${local}" width="${size}" height="${Math.round(size * 1.2)}" alt="Stemma di ${house.name}">`;
   }
-  const { glyph, field, charge } = house.sigil;
+  const { glyph, field, charge, image } = house.sigil;
   const draw = SHOW_DRAWN_GLYPHS ? (GLYPHS[glyph] ?? GLYPHS.plain) : GLYPHS.plain;
+  // Stemma illustrato (data/stemmi/, 250 × 300 px), ritagliato dalla forma dello scudo.
+  // È alzato di IMAGE_LIFT perché la figura non finisca sulla punta: sotto resta il campo,
+  // che in houses.json ha lo stesso colore dello sfondo dell'immagine.
+  const figure = image
+    ? `<image href="${image}" x="5" y="${8 - IMAGE_LIFT}" width="90" height="108" preserveAspectRatio="xMidYMid slice"/>`
+    : draw(charge, field);
   const clip = `sigil-clip-${uid++}`;
   return `<svg class="sigil" viewBox="0 0 100 120" width="${size}" height="${Math.round(size * 1.2)}" role="img" aria-label="Stemma di ${house.name}">
     <defs><clipPath id="${clip}"><path d="${SHIELD}"/></clipPath></defs>
     <g clip-path="url(#${clip})">
       <rect width="100" height="120" fill="${field}"/>
-      ${draw(charge, field)}
+      ${figure}
     </g>
     <path d="${SHIELD}" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="3"/>
   </svg>`;
