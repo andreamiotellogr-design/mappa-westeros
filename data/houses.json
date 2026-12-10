@@ -2,7 +2,7 @@
   "_info": "Casate. Lo stemma è una versione semplificata disegnata da codice (js/ui/sigils.js): 'glyph' è il simbolo, 'field' e 'charge' i colori di sfondo e simbolo. 'head' segue le stesse regole per stagione dei luoghi.",
   "houses": [
     { "id": "stark", "name": "Casa Stark", "motto": "L'inverno sta arrivando", "seat": "grande-inverno", "region": "Il Nord",
-      "sigil": { "image": "data/stemmi/stark.png", "glyph": "wolf", "field": "#f8f4ec", "charge": "#6f767d" },
+      "sigil": { "image": "data/stemmi/stark.png", "lift": 12, "glyph": "wolf", "field": "#f8f4ec", "charge": "#6f767d" },
       "head": [
         { "from": 1, "text": "Eddard Stark" },
         { "from": 2, "text": "Robb Stark, Re del Nord" },
@@ -11,13 +11,13 @@
         { "from": 8, "text": "Sansa Stark, Lady di Grande Inverno" }
       ] },
     { "id": "lannister", "name": "Casa Lannister", "motto": "Udite il mio ruggito!", "seat": "castel-granito", "region": "Terre dell'Ovest",
-      "sigil": { "image": "data/stemmi/lannister.png", "glyph": "lion", "field": "#ac181c", "charge": "#e2b13c" },
+      "sigil": { "image": "data/stemmi/lannister.png", "lift": 12, "glyph": "lion", "field": "#ac181c", "charge": "#e2b13c" },
       "head": [
         { "from": 1, "text": "Tywin Lannister" },
         { "from": 5, "text": "Cersei Lannister" }
       ] },
     { "id": "baratheon", "name": "Casa Baratheon", "motto": "Nostra è la furia", "seat": "capo-tempesta", "region": "Terre della Tempesta",
-      "sigil": { "image": "data/stemmi/baratheon.png", "glyph": "stag", "field": "#fcc81c", "charge": "#1d1d1d" },
+      "sigil": { "image": "data/stemmi/baratheon.png", "lift": 12, "glyph": "stag", "field": "#fcc81c", "charge": "#1d1d1d" },
       "head": [
         { "from": 1, "text": "Re Robert Baratheon" },
         { "from": 2, "text": "Contesa tra Joffrey, Stannis e Renly" },
@@ -27,70 +27,70 @@
         { "from": 7, "text": "Nessun erede legittimo noto" }
       ] },
     { "id": "targaryen", "name": "Casa Targaryen", "motto": "Fuoco e sangue", "seat": "roccia-del-drago", "region": "In esilio a Essos",
-      "sigil": { "image": "data/stemmi/targaryen.png", "glyph": "dragon", "field": "#141414", "charge": "#c0221e" },
+      "sigil": { "image": "data/stemmi/targaryen.png", "lift": 12, "glyph": "dragon", "field": "#141414", "charge": "#c0221e" },
       "head": [
         { "from": 1, "text": "Viserys Targaryen, in esilio" },
         { "from": 2, "text": "Daenerys Targaryen" }
       ] },
     { "id": "tully", "name": "Casa Tully", "motto": "Famiglia, dovere, onore", "seat": "delta-delle-acque", "region": "Terre dei Fiumi",
-      "sigil": { "image": "data/stemmi/tully.png", "glyph": "fish", "field": "#9c1c24", "charge": "#d3d7dc" },
+      "sigil": { "image": "data/stemmi/tully.png", "lift": 12, "glyph": "fish", "field": "#9c1c24", "charge": "#d3d7dc" },
       "head": [
         { "from": 1, "text": "Hoster Tully" },
         { "from": 4, "text": "Edmure Tully, prigioniero dei Frey" }
       ] },
     { "id": "arryn", "name": "Casa Arryn", "motto": "Alto come l'onore", "seat": "nido-dell-aquila", "region": "La Valle",
-      "sigil": { "glyph": "moon-falcon", "field": "#5f9bd5", "charge": "#ffffff" },
+      "sigil": { "image": "data/stemmi/arryn.png", "glyph": "moon-falcon", "field": "#2879c6", "charge": "#ffffff" },
       "head": [
         { "from": 1, "text": "Robin Arryn, con la madre Lysa come reggente" },
         { "from": 5, "text": "Robin Arryn" }
       ] },
     { "id": "greyjoy", "name": "Casa Greyjoy", "motto": "Noi non seminiamo", "seat": "pyke", "region": "Isole di Ferro",
-      "sigil": { "glyph": "kraken", "field": "#161616", "charge": "#d4a83a" },
+      "sigil": { "image": "data/stemmi/greyjoy.png", "glyph": "kraken", "field": "#151414", "charge": "#d4a83a" },
       "head": [
         { "from": 1, "text": "Balon Greyjoy" },
         { "from": 7, "text": "Euron Greyjoy (contestato da Yara)" }
       ] },
     { "id": "tyrell", "name": "Casa Tyrell", "motto": "Crescere forti", "seat": "alto-giardino", "region": "Altopiano",
-      "sigil": { "glyph": "rose", "field": "#2f6b2f", "charge": "#e6c040" },
+      "sigil": { "image": "data/stemmi/tyrell.png", "glyph": "rose", "field": "#17741f", "charge": "#e6c040" },
       "head": [
         { "from": 1, "text": "Mace Tyrell" },
         { "from": 7, "text": "Olenna Tyrell" },
         { "from": 8, "text": "Nessuno: la casata è estinta" }
       ] },
     { "id": "martell", "name": "Casa Martell", "motto": "Mai inchinati, mai piegati, mai spezzati", "seat": "lancia-del-sole", "region": "Dorne",
-      "sigil": { "glyph": "sun-spear", "field": "#e8762c", "charge": "#b5251c" },
+      "sigil": { "image": "data/stemmi/martell.png", "glyph": "sun-spear", "field": "#f68314", "charge": "#b5251c" },
       "head": [
         { "from": 1, "text": "Doran Martell, principe di Dorne" },
         { "from": 7, "text": "Nessuno: il potere è passato a Ellaria Sand" }
       ] },
     { "id": "bolton", "name": "Casa Bolton", "motto": "Le nostre lame sono affilate", "seat": "forte-terrore", "region": "Il Nord",
-      "sigil": { "glyph": "flayed", "field": "#e3aaa0", "charge": "#8c1c1c" },
+      "sigil": { "image": "data/stemmi/bolton.png", "glyph": "flayed", "field": "#f5b3b8", "charge": "#8c1c1c" },
       "head": [
         { "from": 1, "text": "Roose Bolton" },
         { "from": 4, "text": "Roose Bolton, Protettore del Nord" },
         { "from": 7, "text": "Nessuno: la casata è estinta" }
       ] },
     { "id": "frey", "name": "Casa Frey", "motto": null, "seat": "torri-gemelle", "region": "Terre dei Fiumi",
-      "sigil": { "glyph": "towers", "field": "#a3a9ae", "charge": "#2b4f8c" },
+      "sigil": { "image": "data/stemmi/frey.png", "glyph": "towers", "field": "#c2c0bf", "charge": "#2b4f8c" },
       "head": [
         { "from": 1, "text": "Walder Frey" },
         { "from": 7, "text": "Nessuno noto: Walder Frey è stato ucciso" }
       ] },
     { "id": "mormont", "name": "Casa Mormont", "motto": "Qui noi resistiamo", "seat": "isola-dell-orso", "region": "Il Nord",
-      "sigil": { "glyph": "bear", "field": "#2f6b3a", "charge": "#161616" },
+      "sigil": { "image": "data/stemmi/mormont.png", "glyph": "bear", "field": "#1b5524", "charge": "#161616" },
       "head": [
         { "from": 1, "text": "Non nominato (l'erede, Jorah Mormont, è in esilio)" },
         { "from": 6, "text": "Lyanna Mormont" }
       ] },
     { "id": "umber", "name": "Casa Umber", "motto": null, "seat": "ultimo-focolare", "region": "Il Nord",
-      "sigil": { "glyph": "giant", "field": "#9b2b23", "charge": "#e3ddd0" },
+      "sigil": { "image": "data/stemmi/umber.png", "glyph": "giant", "field": "#7e411d", "charge": "#e3ddd0" },
       "head": [
         { "from": 1, "text": "Grande Jon Umber" },
         { "from": 6, "text": "Piccolo Jon Umber" },
         { "from": 7, "text": "Ned Umber" }
       ] },
     { "id": "karstark", "name": "Casa Karstark", "motto": "Il sole d'inverno", "seat": "karhold", "region": "Il Nord",
-      "sigil": { "glyph": "sunburst", "field": "#161616", "charge": "#f2f2f2" },
+      "sigil": { "image": "data/stemmi/karstark.png", "glyph": "sunburst", "field": "#121212", "charge": "#f2f2f2" },
       "head": [
         { "from": 1, "text": "Rickard Karstark" },
         { "from": 4, "text": "Non nominato" },
@@ -98,16 +98,16 @@
         { "from": 7, "text": "Alys Karstark" }
       ] },
     { "id": "tarly", "name": "Casa Tarly", "motto": "Primi in battaglia", "seat": "collina-del-corno", "region": "Altopiano",
-      "sigil": { "glyph": "hunter", "field": "#3a6e3a", "charge": "#c62b20" },
+      "sigil": { "image": "data/stemmi/tarly.png", "glyph": "hunter", "field": "#1f8129", "charge": "#c62b20" },
       "head": [
         { "from": 1, "text": "Randyll Tarly" },
         { "from": 8, "text": "Samwell Tarly, l'unico figlio rimasto" }
       ] },
     { "id": "manderly", "name": "Casa Manderly", "motto": null, "seat": "porto-bianco", "region": "Il Nord",
-      "sigil": { "glyph": "trident", "field": "#2b6c7a", "charge": "#ececec" },
+      "sigil": { "image": "data/stemmi/manderly.png", "glyph": "trident", "field": "#096068", "charge": "#ececec" },
       "head": [{ "from": 1, "text": "Wyman Manderly" }] },
     { "id": "tarth", "name": "Casa Tarth", "motto": null, "seat": "tarth", "region": "Terre della Tempesta",
-      "sigil": { "glyph": "quarterly", "field": "#d97aa3", "charge": "#4166b0" },
+      "sigil": { "image": "data/stemmi/tarth.svg", "glyph": "quarterly", "field": "#0a5ca7", "charge": "#4166b0" },
       "head": [{ "from": 1, "text": "Selwyn Tarth" }] },
     { "id": "guardiani", "name": "Guardiani della Notte", "motto": "Io sono la spada nelle tenebre", "seat": "castello-nero", "region": "La Barriera",
       "kind": "order",

@@ -120,8 +120,6 @@ function imageExists(url) {
 // mostrano solo lo scudo con il colore del campo.
 const SHOW_DRAWN_GLYPHS = false;
 
-const IMAGE_LIFT = 12;
-
 let uid = 0;
 
 /** Restituisce l'SVG dello stemma di una casata. */
@@ -130,13 +128,13 @@ export function sigilSvg(house, size = 48) {
   if (local) {
     return `<img class="sigil sigil--image" src="${local}" width="${size}" height="${Math.round(size * 1.2)}" alt="Stemma di ${house.name}">`;
   }
-  const { glyph, field, charge, image } = house.sigil;
+  const { glyph, field, charge, image, lift = 0 } = house.sigil;
   const draw = SHOW_DRAWN_GLYPHS ? (GLYPHS[glyph] ?? GLYPHS.plain) : GLYPHS.plain;
   // Stemma illustrato (data/stemmi/, 250 × 300 px), ritagliato dalla forma dello scudo.
-  // È alzato di IMAGE_LIFT perché la figura non finisca sulla punta: sotto resta il campo,
-  // che in houses.json ha lo stesso colore dello sfondo dell'immagine.
+  // `lift` (houses.json) lo alza perché la figura non finisca sulla punta: sotto resta il campo,
+  // che ha lo stesso colore dello sfondo dell'immagine. Serve per le immagini con la figura al centro.
   const figure = image
-    ? `<image href="${image}" x="5" y="${8 - IMAGE_LIFT}" width="90" height="108" preserveAspectRatio="xMidYMid slice"/>`
+    ? `<image href="${image}" x="5" y="${8 - lift}" width="90" height="108" preserveAspectRatio="xMidYMid slice"/>`
     : draw(charge, field);
   const clip = `sigil-clip-${uid++}`;
   return `<svg class="sigil" viewBox="0 0 100 120" width="${size}" height="${Math.round(size * 1.2)}" role="img" aria-label="Stemma di ${house.name}">
