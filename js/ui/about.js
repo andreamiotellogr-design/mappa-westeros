@@ -13,7 +13,7 @@ export function createAbout({ dialog, button }) {
     const link = document.createElement('a');
     link.href = `mailto:${email}`;
     link.textContent = email;
-    contact.replaceChildren('Per informazioni, segnalazioni o se sei un illustratore e vuoi partecipare: ', link);
+    contact.replaceChildren('Per partecipare, segnalare un errore o chiedere informazioni: ', link);
     contact.hidden = false;
   };
 
